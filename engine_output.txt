@@ -1,0 +1,4 @@
+READINESS|40
+1|Important Articles of the Madina Pact|High|40|180|34
+2|Results / Significance of the Madina Pact|High|40|180|34
+3|Background of the Pact|Medium|40|120|22

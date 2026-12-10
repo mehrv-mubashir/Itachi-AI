@@ -1,0 +1,225 @@
+[
+  {
+    "id": "4b6f32e24a",
+    "title": "Screenshot 2026-12-05 021320",
+    "updated_at": "Dec 09, 10:53 AM",
+    "updated": 1796842438.5695982,
+    "topics_result": "Yeh **Google AI Studio** ka interface hai, jo developers aur AI enthusiasts ke liye ek playground (manch) hai jahan aap Google ke advanced AI models (jaise yahan **Gemini 4 Hydrogen** dikh raha hai) ke sath experiments kar sakte hain, prompts test kar sakte hain, aur apps build kar sakte hain.\n\n---\n\n### **Key Topics & Study Priority:**\n\n1. **Google AI Studio / Playground Interface**\n   * **Priority:** **High**\n   * **Context:** Yeh ek aisa environment hai jahan aap AI models ko configure karte hain, prompts likhte hain, aur unke parameters (jaise thinking level, tools, system instructions) ko set karte hain taaki apni zaroorat ke mutabiq best output hasil kiya ja sake.\n\n2. **Run Settings & Model Configuration (Gemini 4 Hydrogen)**\n   * **Priority:** **High**\n   * **Context:** Is section mein aap models switch kar sakte hain, system instructions de sakte hain, aur \"Thinking level\" (jaise High) ya \"Tools\" (jaise Google Search, Code execution) enable kar sakte hain jo AI ki performance aur accuracy ko behtar banate hain.\n\n3. **Prompt Engineering & App Building**\n   * **Priority:** **Medium**\n   * **Context:** AI se behtar kaam lene ke liye sahi tarah ke prompts likhna (jaise code review ya data analysis) aur structured outputs generate karna seekhna modern tech studies aur development ka ek ahem hissa hai.",
+    "cpp_topics": [],
+    "chat_messages": [
+      {
+        "role": "user",
+        "content": "🎤 what is this?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yeh **Google AI Studio** ka interface hai, jo developers aur AI enthusiasts ke liye ek playground (manch) hai jahan aap Google ke advanced AI models (jaise yahan **Gemini 4 Hydrogen** dikh raha hai) ke sath experiments kar sakte hain, prompts test kar sakte hain, aur apps build kar sakte hain.\n\n---\n\n### **Key Topics & Study Priority:**\n\n1. **Google AI Studio / Playground Interface**\n   * **Priority:** **High**\n   * **Context:** Yeh ek aisa environment hai jahan aap AI models ko configure karte hain, prompts likhte hain, aur unke parameters (jaise thinking level, tools, system instructions) ko set karte hain taaki apni zaroorat ke mutabiq best output hasil kiya ja sake.\n\n2. **Run Settings & Model Configuration (Gemini 4 Hydrogen)**\n   * **Priority:** **High**\n   * **Context:** Is section mein aap models switch kar sakte hain, system instructions de sakte hain, aur \"Thinking level\" (jaise High) ya \"Tools\" (jaise Google Search, Code execution) enable kar sakte hain jo AI ki performance aur accuracy ko behtar banate hain.\n\n3. **Prompt Engineering & App Building**\n   * **Priority:** **Medium**\n   * **Context:** AI se behtar kaam lene ke liye sahi tarah ke prompts likhna (jaise code review ya data analysis) aur structured outputs generate karna seekhna modern tech studies aur development ka ek ahem hissa hai."
+      }
+    ],
+    "quiz_result": "",
+    "cpp_report": null,
+    "voice_script": "",
+    "unread": true
+  },
+  {
+    "id": "c1c9478196",
+    "title": "Screenshot 2026-12-03 104914",
+    "updated_at": "Dec 09, 10:33 AM",
+    "updated": 1796841229.2078674,
+    "topics_result": "Yeh system information ka page hai jo aapke computer ki details dikha raha hai. Main iski main specifications aasaan alfaz mein bata deta hoon:\n\n1. **Operating System:** Microsoft Windows 11 Pro (Yeh aapka operating system hai)\n2. **Processor:** Intel(R) Core(TM) i7-1360P, 12 Cores, 16 Logical Processors (Yeh aapke computer ka 'brain' hai jo kaafi fast aur powerful hai)\n3. **System Model:** HP EliteBook 840 14 inch G10 Notebook PC (Yeh aapke laptop ka exact model hai)\n4. **System Manufacturer:** HP\n5. **BIOS Mode:** UEFI (Yeh modern boot system hai)\n\nAgar aapko kisi aur specific component (jaise RAM ya Graphics) ke baare mein janna ho, toh zaroor batayein!",
+    "cpp_topics": [],
+    "chat_messages": [
+      {
+        "role": "user",
+        "content": "🎤 briefly"
+      },
+      {
+        "role": "assistant",
+        "content": "Yeh system information ka page hai jo aapke computer ki details dikha raha hai. Main iski main specifications aasaan alfaz mein bata deta hoon:\n\n1. **Operating System:** Microsoft Windows 11 Pro (Yeh aapka operating system hai)\n2. **Processor:** Intel(R) Core(TM) i7-1360P, 12 Cores, 16 Logical Processors (Yeh aapke computer ka 'brain' hai jo kaafi fast aur powerful hai)\n3. **System Model:** HP EliteBook 840 14 inch G10 Notebook PC (Yeh aapke laptop ka exact model hai)\n4. **System Manufacturer:** HP\n5. **BIOS Mode:** UEFI (Yeh modern boot system hai)\n\nAgar aapko kisi aur specific component (jaise RAM ya Graphics) ke baare mein janna ho, toh zaroor batayein!"
+      },
+      {
+        "role": "user",
+        "content": "Explain all these topics clearly with practical examples."
+      },
+      {
+        "role": "assistant",
+        "content": "ਸसत ਸ੍ਰੀ ਅकाल जी! ਤੁਹਾਡੇ ਕੰਪਿਊਟਰ (HP EliteBook 840 G10) ਦੀ ਸਿਸਟਮ ਜਾਣਕਾਰੀ (System Information) ਨੂੰ ਆਸਾਨ ਉਦਾਹਰਣਾਂ ਨਾਲ ਸਮਝਦੇ ਹਾਂ। \n\nਇੱਥੇ ਮੁੱਖ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ (Specifications) ਅਤੇ ਉਹਨਾਂ ਦੇ ਅਸਲ ਜੀਵਨ ਦੀਆਂ ਉਦਾਹਰਣਾਂ ਦਿੱਤੀਆਂ ਗਈਆਂ ਹਨ:\n\n1. **Operating System (Microsoft Windows 11 Pro):**\n   * **ਮਤਲਬ:** ਇਹ ਤੁਹਾਡੇ ਕੰਪਿਊਟਰ ਦਾ ਮੇਨ ਸੌਫਟਵੇਅਰ ਹੈ।\n   * **ਉਦਾਹਰਣ:** ਜਿਵੇਂ ਕਿਸੇ ਘਰ ਨੂੰ ਚਲਾਉਣ ਲਈ ਇੱਕ ਮੈਨੇਜਰ ਜਾਂ ਮੁਖੀ ਦੀ ਲੋੜ ਹੁੰਦੀ ਹੈ, ਬਿਲਕੁਲ ਉਸੇ ਤਰ੍ਹਾਂ Windows 11 Pro ਤੁਹਾਡੇ ਕੰਪਿਊਟਰ ਦੇ ਸਾਰੇ ਪ੍ਰੋਗਰਾਮਾਂ ਅਤੇ ਫਾਈਲਾਂ ਨੂੰ ਮੈਨੇਜ ਕਰਦਾ ਹੈ।\n\n2. **Processor (Intel Core i7-1360P, 12 Cores):**\n   * **ਮਤਲਬ:** ਇਹ ਤੁਹਾਡੇ ਕੰਪਿਊਟਰ ਦਾ 'ਦਿਮਾਗ' ਹੈ।\n   * **ਉਦਾਹਰਣ:** ਜਿਵੇਂ ਇੱਕ ਤੇਜ਼ ਦਿਮਾਗ ਵਾਲਾ ਵਿਅਕਤੀ ਗਣਿਤ ਦੇ ਸਵਾਲ ਮਿੰਟਾਂ ਵਿੱਚ ਹੱਲ ਕਰ ਲੈਂਦਾ ਹੈ, ਇਹ ਪਾਵਰਫੁੱਲ ਪ੍ਰੋਸੈਸਰ ਇੱਕੋ ਸਮੇਂ ਕਈ ਵੱਡੇ ਕੰਮ (ਜਿਵੇਂ ਵੀਡੀਓ ਐਡਿਟਿੰਗ ਅਤੇ ਗੇਮਿੰਗ) ਬਿਨਾਂ ਕਿਸੇ ਰੁਕਾਵਟ ਦੇ ਕਰ ਸਕਦਾ ਹੈ।\n\n3. **System Model (HP EliteBook 840 14 inch G10):**\n   * **ਮਤਲਬ:** ਇਹ ਤੁਹਾਡੇ ਲੈਪਟਾਪ ਦਾ ਕੰਪਨੀ ਅਤੇ ਮਾਡਲ ਨਾਮ ਹੈ।\n   * **ਉਦਾਹਰਣ:** ਜਿਵੇਂ ਕਾਰਾਂ ਵਿੱਚ ਮਾਡਲ ਹੁੰਦੇ ਹਨ (ਜਿਵੇਂ Honda Civic), ਉਸੇ ਤਰ੍ਹਾਂ HP EliteBook ਤੁਹਾਡੇ ਲੈਪਟਾਪ ਦੀ ਪਛਾਣ ਹੈ ਜੋ ਕਿ ਕੰਮਕਾਜ ਲਈ ਬਹੁਤ ਵਧੀਆ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।\n\n4. **BIOS Mode (UEFI):**\n   * **ਮਤਲਬ:** ਇਹ ਕੰਪਿਊਟਰ ਨੂੰ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਆਨ (Boot) ਕਰਨ ਵਾਲਾ ਸਿਸਟਮ ਹੈ।\n   * **ਉਦਾਹਰਣ:** ਜਿਵੇਂ ਸਵੇਰੇ ਉੱਠਦਿਆਂ ਹੀ ਸਾਨੂੰ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਸਾਡੀ ਹੋਸ਼ ਆਉਂਦੀ ਹੈ, ਉਸੇ ਤਰ੍ਹਾਂ UEFI ਕੰਪਿਊਟਰ ਦੇ ਚਾਲੂ ਹੋਣ ਵੇਲੇ ਸਾਰੇ ਭਾਗਾਂ ਨੂੰ ਤਿਆਰ ਕਰਦਾ ਹੈ।\n\nਕੀ ਤੁਸੀਂ ਇਸ ਵਿੱਚੋਂ ਕਿਸੇ ਹੋਰ ਹਿੱਸੇ (ਜਿਵੇਂ RAM ਜਾਂ Storage) ਬਾਰੇ ਵੀ ਜਾਣਨਾ ਚਾਹੁੰਦੇ ਹੋ? ਮੈਂ ਹਮੇਸ਼ਾ ਤੁਹਾਡੀ ਮਦਦ ਲਈ ਤਿਆਰ ਹਾਂ!"
+      },
+      {
+        "role": "user",
+        "content": "Create concise and high-yield bullet-point revision notes for the exam."
+      },
+      {
+        "role": "assistant",
+        "content": "پیارے طالب علم! آپ کے کمپیوٹر سسٹم انفارمیشن (System Information) کے امتحان کے لیے اہم اور مختصر نوٹس (High-Yield Revision Notes) ذیل میں دیے گئے ہیں:\n\n* **Operating System (OS):** Microsoft Windows 11 Pro \n  * *مثال:* جیسے ہمارے جسم میں روح ہوتی ہے، ویسے ہی کمپیوٹر میں OS وہ سافٹ ویئر ہے جو تمام ہارڈ ویئر اور دیگر پروگرامز کو چلاتا ہے۔\n* **Processor (CPU):** Intel(R) Core(TM) i7-1360P (12 Cores, 16 Logical Processors)\n  * *مثال:* یہ کمپیوٹر کا \"دماغ\" (Brain) ہے۔ جتنا اچھا پروسیسر ہوگا، کمپیوٹر اتنی ہی تیزی سے پیچیدہ کام (جیسے گیمنگ یا ویڈیو ایڈیٹنگ) کرے گا۔\n* **System Model & Manufacturer:** HP EliteBook 840 14 inch G10 (HP)\n  * *معلومات:* یہ اس بات کی شناخت ہے کہ آپ کا لیپ ٹاپ کس کمپنی (HP) کا اور کون سا ماڈل ہے۔\n* **BIOS Mode:** UEFI\n  * *مثال:* یہ کمپیوٹر کا جدید ترین بوٹ سسٹم ہے جو کمپیوٹر آن ہوتے ہی ہارڈ ویئر کو چیک کرتا ہے اور ونڈوز کو لوڈ کرتا ہے۔\n\nامتحان کی تیاری کے لیے ان پوائنٹس کو اچھے سے یاد کر لیں! اگر کسی اور چیز کی ضرورت ہو تو ضرور بتائیں، میں یہیں ہوں۔ 🌟"
+      }
+    ],
+    "quiz_result": "",
+    "cpp_report": null,
+    "voice_script": ""
+  },
+  {
+    "id": "797f5c7047",
+    "title": "download",
+    "updated_at": "Dec 09, 09:48 AM",
+    "updated": 1796838496.2422605,
+    "topics_result": "Hello! It looks like you shared a beautiful image that symbolizes love, positivity, and connection. If this image is part of a study topic (such as in Psychology, Sociology, Art, or Communication studies), here is a breakdown of how key themes related to it are typically prioritized in exams:\n\n### **Key Study Topics & Exam Priorities**\n\n1. **Non-Verbal Communication & Body Language**\n   * **Priority:** **High**\n   * **Context:** Hand gestures (kinesics) are a major topic in communication studies. Gestures like the heart shape convey universal positive emotions and empathy across different cultures.\n\n2. **Psychology of Emotion & Connection**\n   * **Priority:** **High**\n   * **Context:** Explores how visual metaphors (like framing the sun in a heart) evoke feelings of warmth, belonging, and emotional bonding.\n\n3. **Symbolism in Visual Arts & Media Studies**\n   * **Priority:** **Medium**\n   * **Context:** Analyzes how nature (sunsets, oceans) and human gestures are combined in photography and media to create specific moods or commercial appeals (e.g., tourism, wellness).\n\n---\n\nPlease let me know if you are studying a specific subject (like psychology, communication, or art history) related to this image, and I’ll be happy to dive deeper into the concepts with you!",
+    "cpp_topics": [],
+    "chat_messages": [
+      {
+        "role": "user",
+        "content": "Explain all these topics clearly with practical examples."
+      },
+      {
+        "role": "assistant",
+        "content": "Hello! Bilkul, main aapko yeh saare topics aasan aur practical examples ke sath samjhata hoon taake exam ke liye aapki tayari bilkul pakki ho jaye. \n\nChaliye, in teeno key topics ko ek-ek karke detail mein dekhte hain:\n\n---\n\n### 1. Non-Verbals & Body Language (Ghair-Zubani Iblagh)\n* **Yeh kya hai:** Jab hum bina kuch bole apne haath, chehre ke taassurat (expressions), ya posture ke zariye baat karte hain, usay non-verbal communication kehte hain. Isme \"Kinesics\" (body movements ki study) sabse ahem hai.\n* **Practical Example:** Jaise aapne dekha hoga jab koi cricket match mein century banata hai, toh woh haath se dil ka nishaan (heart sign) banata hai ya kiss deta hai. Bina ek lafz bole, sab samajh jaate hain ke woh khush hai aur pyaar ya shukriya ada kar raha hai. \n* **Exam Context:** Yeh cross-cultural psychology aur communication mein bohat pocha jata hai ke kuch gestures poori duniya mein aik hi matlab rakhte hain (jaise gale milna ya dil ka sign banana).\n\n### 2. Psychology of Emotion & Connection (Jazbaat aur Taaluq ka Ilm)\n* **Yeh kya hai:** Yeh topic yeh dekhta hai ke kaise insaan ki aankhein aur dimaag tasveeron (visuals) ko dekh kar achay ya buray jazbaat mehsoos karte hain. Kuch manzar dekh kar humein sukoon kyun milta hai?\n* **Practical Example:** Shaam ke waqt suraj dhalne (sunset) ka manzar dekhna aur uske sath haath se framing karna—yeh insaan ko khushi, umeed (hope), aur qudrat ke sath juda hone ka ehsaas dilata hai. Yeh therapy aur mental health mein bhi use hota hai ke kaise positive visual aids depression kam karte hain.\n* **Exam Context:** Isme \"Visual Metaphors\" ka concept aata hai ke kaise aik aam cheez (suraj) kisi baray jazbaat (pyaar ya sukoon) ki alamat ban jaati hai.\n\n### 3. Symbolism in Visual Arts & Media Studies (Tasveeron aur Media mein Alamat)\n* **Yeh kya hai:** Isme hum yeh padhte hain ke ads, movies, aur photography mein alag-alag cheezon (jaise samandar, phool, suraj, ya gestures) ko kisi khaas maqsad ya mood ko dikhane ke liye kaise istemal kiya jata hai.\n* **Practical Example:** Tourism ya wellness (fitness/health) ke ads mein aksar aik khubsurat sunset ke sath positive body language dikhayi jaati hai. Iska maqsad dekhne wale ke dil mein positive feeling jagana hota hai taake woh us brand ya jagah se attract ho jaye.\n* **Exam Context:** Media studies ke paper mein aksar pucha jata hai ke \"Visual Imagery\" aur \"Branding\" mein symbols ka kya kirdar hota hai.\n\n---\n\nUmeed hai ab yeh teeno concepts aapko achi tarah samajh aa gaye honge! Agar inmein se kisi bhi topic par mazeed detail chahiye ya koi aur sawaal hai, toh aap mujhse bejhijhak pooch sakte hain. Main hamesha aapki madad ke liye tayar hoon!"
+      },
+      {
+        "role": "user",
+        "content": "aik image is jesi banake bhejo mujhe"
+      },
+      {
+        "role": "assistant",
+        "content": "Arey wah! 🌅❤️ Agar mere paas image banane ki (image generation) power hoti, toh main aapke liye zaroor ek khoobsurat si image bana kar bhejta jisme haath se heart shape bana kar uske andar pyara sa sunset dikhta! \n\nLekin main aapko yeh zaroor bata sakta hoon ke aap aisi image khud kaise bana sakte hain ya capture kar sakte hain:\n* **Photography Tip:** Jab aap kisi beach ya khuli jagah par hoon, toh apne partner ya dost ko kahein ke wo suraj (sunset) ke samne apne haath se heart ka sign banayein. Aap camera ko thoda neeche se focus karein taake suraj bilkul us heart ke beech mein aa jaye.\n* **AI Image Generators:** Agar aap AI se banwana chahte hain, toh aap kisi bhi AI tool (jaise Midjourney ya DALL-E) par yeh prompt likh kar aisi image generate karwa sakte hain: *\"A person making a hand heart gesture framing a beautiful sunset over the ocean.\"*\n\nWese bataiye, kya aap photography ya media studies ke kisi project ke liye aisi image ki baat kar rahe thay?"
+      }
+    ],
+    "quiz_result": "",
+    "cpp_report": null,
+    "voice_script": ""
+  },
+  {
+    "id": "6cab1d8540",
+    "title": "download",
+    "updated_at": "Dec 09, 12:07 AM",
+    "updated": 1796803635.988234,
+    "topics_result": "Yeh sunset ke waqt hands se banaya hua ek heart shape hai, jahan suraj ki roshni heart ke andar chamak rahi hai.",
+    "cpp_topics": [],
+    "chat_messages": [
+      {
+        "role": "user",
+        "content": "🎤 Voice command"
+      },
+      {
+        "role": "assistant",
+        "content": "Yeh sunset ke waqt hands se banaya hua ek heart shape hai, jahan suraj ki roshni heart ke andar chamak rahi hai.",
+        "feedback": "like"
+      }
+    ],
+    "quiz_result": "",
+    "cpp_report": null,
+    "voice_script": ""
+  },
+  {
+    "id": "b7f1a7e167",
+    "title": "WEEK 3 -4 with changes",
+    "updated_at": "Dec 08, 11:56 PM",
+    "updated": 1796803001.8238285,
+    "topics_result": "Hello there! 👋 Let's break down Chapter 2: Limits and Continuity from your notes so you can crush your upcoming exams. \n\nHere is a prioritized list of the core topics covered across these pages, along with my advice on where to focus your study energy:\n\n---\n\n### **Key Topics & Study Priority**\n\n1. **Evaluating Limits (Algebraic & Direct Substitution)**\n   * **Priority:** 🔥 **High**\n   * **Where to find it:** Pages 1, 3, 6, 7\n   * **Why:** The foundation of calculus. You *must* master factoring, rationalizing denominators (like Example 2 on page 6), and applying limit laws to avoid indeterminate forms like $\\frac{0}{0}$.\n\n2. **One-Sided Limits and Piecewise Functions**\n   * **Priority:** 🔥 **High**\n   * **Where to find it:** Pages 2, 3, 4, 13, 14\n   * **Why:** A two-sided limit $\\lim_{x \\to c} f(x) = L$ exists **if and only if** both the left-hand limit ($c^-$) and right-hand limit ($c^+$) exist and are equal. Expect piecewise function problems on almost every test!\n\n3. **Limits Involving Infinity & Rational Functions ($x \\to \\pm\\infty$)**\n   * **Priority:** ⚡ **Medium-High**\n   * **Where to find it:** Pages 8, 9, 10, 11\n   * **Why:** Quick rules apply here! Remember the rule on page 9: compare degrees of the numerator and denominator to determine if the limit is zero, finite, or infinite.\n\n4. **Trigonometric Limits & The Sandwich (Squeeze) Theorem**\n   * **Priority:** ⚡ **Medium**\n   * **Where to find it:** Pages 5, 7, 8\n   * **Why:** Memorize the fundamental limit $\\lim_{\\theta \\to 0} \\frac{\\sin \\theta}{\\theta} = 1$ (found on page 5). It's the key to solving most trig limit problems using clever substitutions.\n\n5. **Continuity and Continuity Tests**\n   * **Priority:** 🔥 **High**\n   * **Where to find it:** Pages 12, 13, 14, 15, 16, 17\n   * **Why:** A function is continuous at $x = c$ if:\n     1. $f(c)$ is defined,\n     2. $\\lim_{x \\to c} f(x)$ exists, and\n     3. $\\lim_{x \\to c} f(x) = f(c)$.\n     Be prepared for problems asking you to find an unknown constant (like parameter $a$ on page 17) to make a function continuous.\n\n6. **Limits with Absolute Value Functions**\n   * **Priority:** 💡 **Low-Medium**\n   * **Where to find it:** Page 18\n   * **Why:** Test your understanding of piecewise definitions (splitting absolute values into positive and negative branches based on direction).\n\n---\n\n### **Study Mentor Tip:**\nWhen practicing limits, always check for direct substitution first. If you get a forbidden indeterminate form like $\\frac{0}{0}$, don't panic—just factor, rationalize, or simplify, and try again! \n\nYou've got this! Let me know if you want to work through a specific example step-by-step. 💪😊",
+    "cpp_topics": [],
+    "chat_messages": [
+      {
+        "role": "user",
+        "content": "explain it briefly"
+      },
+      {
+        "role": "assistant",
+        "content": "Hello! 👋 Yeh lijiye, aapki **Chapter 2: Limits and Continuity (WEEK 3-4)** ka ek quick aur easy summary, taaki aapke exams ki tayari asaan ho jaye! \n\nIn notes mein 5 main topics hain jin par aapko focus karna hai:\n\n1. **Evaluating Limits (High Priority 🚀):**\n   Isme aapko direct substitution, factoring, aur denominator ko rationalize karna seekhna hai taaki $\\frac{0}{0}$ jaisi indeterminate forms se bach sakein (Pages 1, 3, 6, 7).\n\n2. **One-Sided Limits & Piecewise Functions (High Priority 🚀):**\n   Yaad rakhein, two-sided limit tabhi exist karti hai jab Left-Hand Limit (LHL) aur Right-Hand Limit (RHL) dono barabar hon. Piecewise functions ke yeh sawal exams mein lazmi aate hain! (Pages 2, 3, 4, 13, 14).\n\n3. **Limits Involving Infinity (Medium-High Priority ⚡):**\n   Numerator aur denominator ki degrees ko compare karne ka short rule yaad rakhein taki limit easily find ho sake (Pages 8, 9, 10, 11).\n\n4. **Trigonometric Limits & Squeeze Theorem (Medium Priority ⚡):**\n   Sabse important formula jo aapko yaad rakhna hai woh hai: $\\lim_{\\theta \\to 0} \\frac{\\sin \\theta}{\\theta} = 1$ (Page 5).\n\n5. **Continuity & Tests (High Priority 🚀):**\n   Koi bhi function $x = c$ par continuous tab hota hai jab:\n   * $f(c)$ defined ho,\n   * $\\lim_{x \\to c} f(x)$ exist kare, aur\n   * Dono ki values equal hon (Pages 12-17).\n\nAgar inmein se kisi bhi topic ya example ko detail mein samajhna ho, toh mujhe zaroor batayein! Aap yeh aaram se kar lenge, good luck! 💪✨"
+      }
+    ],
+    "quiz_result": "",
+    "cpp_report": null,
+    "voice_script": ""
+  },
+  {
+    "id": "cd3c6842be",
+    "title": "WEEK 3 -4 with changes",
+    "updated_at": "Dec 08, 11:54 PM",
+    "updated": 1796802854.1190886,
+    "topics_result": "Assalam-o-Alaikum! Welcome to your study guide for **Chapter Two: Limits and Continuity**. This document covers the foundational concepts of calculus that are heavily tested in midterms and finals. \n\nHere is the breakdown of the key topics covered in these notes, along with their exam priority:\n\n---\n\n### 📚 Key Topics & Exam Priority\n\n1. **Basic Limit Definition & Properties (Theorem 1 & 2)** — **[High Priority]**\n   * *What it is:* Understanding how functions behave as $x$ approaches a value $c$, including polynomial and rational function limits.\n   * *Key reference:* Pages 1–2.\n\n2. **One-Sided Limits (Left-hand & Right-hand limits)** — **[High Priority]**\n   * *What it is:* Evaluating $\\lim_{x \\to c^+} f(x)$ and $\\lim_{x \\to c^-} f(x)$. A two-sided limit exists if and only if both one-sided limits are equal.\n   * *Key reference:* Pages 2–4 (crucial for piecewise functions like Ex. 45 & 50).\n\n3. **Trigonometric Limits & The Sandwich (Squeeze) Theorem** — **[High Priority]**\n   * *What it is:* Using standard limits like $\\lim_{\\theta \\to 0} \\frac{\\sin\\theta}{\\theta} = 1$ and solving trigonometric indeterminate forms.\n   * *Key reference:* Pages 5, 7, and 8.\n\n4. **Limits Involving Infinity & Rational Functions at $\\infty$** — **[Medium Priority]**\n   * *What it is:* Finding horizontal asymptotes by dividing numerator and denominator by the highest power of $x$ in the denominator, and analyzing degrees of polynomials.\n   * *Key reference:* Pages 9–11.\n\n5. **Continuity & The Continuity Test** — **[High Priority]**\n   * *What it is:* Testing if a function is continuous at a point using the 3-step rule: \n     1. $f(c)$ exists, \n     2. $\\lim_{x \\to c} f(x)$ exists, and \n     3. $\\lim_{x \\to c} f(x) = f(c)$.\n   * *Key reference:* Pages 12–17 (frequently tested with piecewise functions and finding unknown constants like variable $a$ on page 17).\n\n6. **Absolute Value Limits** — **[Medium Priority]**\n   * *What it is:* Splitting absolute value expressions into piecewise functions based on whether the input is positive or negative near the target value.\n   * *Key reference:* Page 18.\n\n---\n\n### 💡 Study Tip from Your Mentor:\nWhenever you see a **piecewise function** (functions defined with curly brackets `{`), *always* check the one-sided limits from the left and right first. It's the #1 spot where students lose points in exams!\n\nGood luck with your prep! Let me know if you need any specific example from these pages solved step-by-step. Keep up the great work! ✨",
+    "cpp_topics": [],
+    "chat_messages": [
+      {
+        "role": "user",
+        "content": "Explain all these topics clearly with practical examples."
+      },
+      {
+        "role": "assistant",
+        "content": "Waalaikum Assalam! Main aapka study mentor hoon, aur yeh raha **Chapter Two: Limits and Continuity** ka mukammal aur asaan explanation, taake aapke midterms aur finals ki tayari zabardast ho jaye. \n\nChaliye, in saare 6 topics ko step-by-step, misalon (examples) ke sath samajhte hain:\n\n---\n\n### 1. Basic Limit Definition & Properties (Theorem 1 & 2) — **[High Priority]**\n* **Samajhne ka tareeqa:** Limit humein yeh batati hai ke jab $x$ kisi khas number $c$ ke bohot qareeb jata hai, toh function $f(x)$ ki value kis number ki taraf barh rahi hai. Isme hum direct substitution ya properties (jaise sum, product, quotient rules) use karte hain.\n* **Example:** \n  $$\\lim_{x \\to 2} (3x^2 + 5)$$\n  Yahan $x$ ki jagah 2 put kardein: \n  $$3(2)^2 + 5 = 3(4) + 5 = 12 + 5 = 17$$\n* **Study Guide Ref:** Pages 1–2.\n\n---\n\n### 2. One-Sided Limits (Left-hand & Right-hand limits) — **[High Priority]**\n* **Samajhne ka tareeqa:** \n  * **Right-hand limit ($x \\to c^+$):** Jab $x$ $c$ se baray numbers se qareeb aaye.\n  * **Left-hand limit ($x \\to c^-$):** Jab $x$ $c$ se chhotay numbers se qareeb aaye.\n  * **Rule:** Limit tabhi exist karegi jab **Left-Hand Limit (LHL) = Right-Hand Limit (RHL)** ho. Yeh piecewise functions ke liye bohot zaroori hai.\n* **Example:** Agar koi piecewise function ho, toh hum pehle left side se limit check karte hain aur phir right side se. Agar dono barabar aayein, toh limit exist karti hai.\n* **Study Guide Ref:** Pages 2–4 (Ex. 45 & 50 zaroor dekhna!).\n\n---\n\n### 3. Trigonometric Limits & The Sandwich (Squeeze) Theorem — **[High Priority]**\n* **Samajhne ka tareeqa:** Trigonometry mein hum sab se bara aur important formula use karte hain:\n  $$\\lim_{\\theta \\to 0} \\frac{\\sin\\theta}{\\theta} = 1$$\n  Aur **Sandwich Theorem** (Squeeze Theorem) tab use hota hai jab kisi mushkil trigonometric function ki limit direct na nikal rahi ho, toh hum use doosri do asaan functions ke beech \"squeeze\" kar ke limit nikalte hain.\n* **Example:** \n  $$\\lim_{x \\to 0} \\frac{\\sin 5x}{x}$$\n  Isay solve karne ke liye oper aur neechay 5 se multiply/divide karein: \n  $$5 \\cdot \\lim_{x \\to 0} \\frac{\\sin 5x}{5x} = 5(1) = 5$$\n* **Study Guide Ref:** Pages 5, 7, aur 8.\n\n---\n\n### 4. Limits Involving Infinity & Rational Functions at $\\infty$ — **"
+      }
+    ],
+    "quiz_result": "",
+    "cpp_report": null,
+    "voice_script": ""
+  },
+  {
+    "id": "52c872f976",
+    "title": "Lecture 7 and 8",
+    "updated_at": "Dec 08, 10:13 PM",
+    "updated": 1796796832.4025881,
+    "topics_result": "Here is a step-by-step breakdown and study guide for your lecture on **Database Management (SE-101)**. \n\n---\n\n### 🎯 Key Topics & Exam Priority\n\n| Topic | Key Focus | Exam Priority |\n| :--- | :--- | :--- |\n| **Database vs DBMS Basics** | Definitions, Data Hierarchy (Bit $\\rightarrow$ Database) | **Medium** |\n| **Relational Model Terms** | Tables (Relations), Records (Tuples), Fields (Attributes/Domains) | **High** |\n| **File Processing vs Database System** | Major disadvantages of file systems & advantages of DBMS | **High** |\n| **Keys (Primary Key vs Foreign Key)** | How tables link together | **High** |\n| **ACID Properties** | Atomicity, Consistency, Isolation, Durability | **High** |\n| **Basic SQL Commands** | `SELECT`, `INSERT`, `UPDATE`, `DELETE`, basic queries | **Medium** |\n| **Data Maintenance & Indexing** | Updating, cleaning, archiving, role of indexes | **Low - Medium** |\n\n---\n\n### 📖 Step-by-Step Lecture Explanation\n\n#### **Step 1: What is Data, Database, and DBMS? (Slides 2–4)**\n* **Data:** Raw facts and figures with no specific meaning on their own (e.g., `1`, `Ali`, `19`).\n* **Database:** A structured collection of related data.\n* **DBMS (Database Management System):** Software/programs that let you define, store, access, retrieve, and update that data efficiently (e.g., MySQL, Oracle, MS Access).\n* **Data Hierarchy (Smallest to Largest):**\n  $$\\text{Bit (0 or 1)} \\rightarrow \\text{Byte (character)} \\rightarrow \\text{Field (attribute)} \\rightarrow \\text{Record (row)} \\rightarrow \\text{File/Table} \\rightarrow \\text{Database}$$\n* **Terminology Match:**\n  * **Column** = Field = Attribute = Domain\n  * **Row** = Record = Tuple\n  * **Table** = Relation\n\n---\n\n#### **Step 2: Why Did We Move Away from File-Based Systems? (Slides 10–14)**\nIn older systems, each department kept its own separate files (e.g., Library files, Exam files, Fee files). This caused serious issues:\n1. **Redundancy & Inconsistency:** The same student info is stored multiple times. If an address updates in one file and not the other, data contradicts itself.\n2. **Data Isolation:** Difficult to combine data from different department files.\n3. **Atomicity Problem:** File systems cannot guarantee \"all-or-nothing\" execution. For example, if a bank deducts money from Account A and crashes before adding to Account B, the money is lost!\n4. **Security & Integrity Issues:** Cannot easily enforce constraints (like valid marks range) or set different permission levels for different users.\n\n---\n\n#### **Step 3: Advantages of the Database Approach (Slides 15–20)**\nA centralized DBMS solves the above problems:\n* **Controlled Redundancy & High Consistency:** Stored once; updating one place reflects everywhere.\n* **Concurrency:** Multiple users can access the same data without corrupting it.\n* **Data Independence:** Physical storage can change without breaking user applications.\n* **Integrity Constraints:** Rules are enforced automatically (e.g., marks cannot be negative).\n\n---\n\n#### **Step 4: Linking Tables — Keys (Slides 21, 24)**\n* **Primary Key (PK):** A unique identifier for every row in a table (e.g., `Roll No`). No duplicates allowed.\n* **Foreign Key (FK):** A column in one table that refers to the Primary Key of another table, creating a relationship between them.\n  * *Example:* In the `Marks` table, `Roll No` links each record back to the `Student` table.\n\n---\n\n#### **Step 5: SQL Commands & ACID Properties (Slides 22–23)**\n1. **Basic SQL Commands:**\n   * `SELECT`: Read data.\n   * `INSERT`: Add a new row.\n   * `UPDATE`: Modify existing data.\n   * `DELETE`: Remove a row.\n   * *Slide Query Solution:* \n     ```sql",
+    "cpp_topics": [],
+    "chat_messages": [
+      {
+        "role": "user",
+        "content": "🎤 explain step by step"
+      },
+      {
+        "role": "assistant",
+        "content": "Here is a step-by-step breakdown and study guide for your lecture on **Database Management (SE-101)**. \n\n---\n\n### 🎯 Key Topics & Exam Priority\n\n| Topic | Key Focus | Exam Priority |\n| :--- | :--- | :--- |\n| **Database vs DBMS Basics** | Definitions, Data Hierarchy (Bit $\\rightarrow$ Database) | **Medium** |\n| **Relational Model Terms** | Tables (Relations), Records (Tuples), Fields (Attributes/Domains) | **High** |\n| **File Processing vs Database System** | Major disadvantages of file systems & advantages of DBMS | **High** |\n| **Keys (Primary Key vs Foreign Key)** | How tables link together | **High** |\n| **ACID Properties** | Atomicity, Consistency, Isolation, Durability | **High** |\n| **Basic SQL Commands** | `SELECT`, `INSERT`, `UPDATE`, `DELETE`, basic queries | **Medium** |\n| **Data Maintenance & Indexing** | Updating, cleaning, archiving, role of indexes | **Low - Medium** |\n\n---\n\n### 📖 Step-by-Step Lecture Explanation\n\n#### **Step 1: What is Data, Database, and DBMS? (Slides 2–4)**\n* **Data:** Raw facts and figures with no specific meaning on their own (e.g., `1`, `Ali`, `19`).\n* **Database:** A structured collection of related data.\n* **DBMS (Database Management System):** Software/programs that let you define, store, access, retrieve, and update that data efficiently (e.g., MySQL, Oracle, MS Access).\n* **Data Hierarchy (Smallest to Largest):**\n  $$\\text{Bit (0 or 1)} \\rightarrow \\text{Byte (character)} \\rightarrow \\text{Field (attribute)} \\rightarrow \\text{Record (row)} \\rightarrow \\text{File/Table} \\rightarrow \\text{Database}$$\n* **Terminology Match:**\n  * **Column** = Field = Attribute = Domain\n  * **Row** = Record = Tuple\n  * **Table** = Relation\n\n---\n\n#### **Step 2: Why Did We Move Away from File-Based Systems? (Slides 10–14)**\nIn older systems, each department kept its own separate files (e.g., Library files, Exam files, Fee files). This caused serious issues:\n1. **Redundancy & Inconsistency:** The same student info is stored multiple times. If an address updates in one file and not the other, data contradicts itself.\n2. **Data Isolation:** Difficult to combine data from different department files.\n3. **Atomicity Problem:** File systems cannot guarantee \"all-or-nothing\" execution. For example, if a bank deducts money from Account A and crashes before adding to Account B, the money is lost!\n4. **Security & Integrity Issues:** Cannot easily enforce constraints (like valid marks range) or set different permission levels for different users.\n\n---\n\n#### **Step 3: Advantages of the Database Approach (Slides 15–20)**\nA centralized DBMS solves the above problems:\n* **Controlled Redundancy & High Consistency:** Stored once; updating one place reflects everywhere.\n* **Concurrency:** Multiple users can access the same data without corrupting it.\n* **Data Independence:** Physical storage can change without breaking user applications.\n* **Integrity Constraints:** Rules are enforced automatically (e.g., marks cannot be negative).\n\n---\n\n#### **Step 4: Linking Tables — Keys (Slides 21, 24)**\n* **Primary Key (PK):** A unique identifier for every row in a table (e.g., `Roll No`). No duplicates allowed.\n* **Foreign Key (FK):** A column in one table that refers to the Primary Key of another table, creating a relationship between them.\n  * *Example:* In the `Marks` table, `Roll No` links each record back to the `Student` table.\n\n---\n\n#### **Step 5: SQL Commands & ACID Properties (Slides 22–23)**\n1. **Basic SQL Commands:**\n   * `SELECT`: Read data.\n   * `INSERT`: Add a new row.\n   * `UPDATE`: Modify existing data.\n   * `DELETE`: Remove a row.\n   * *Slide Query Solution:* \n     ```sql"
+      },
+      {
+        "role": "user",
+        "content": "ab urdu me"
+      },
+      {
+        "role": "assistant",
+        "content": "Aap ke **Database Management (SE-101)** ke Lectures 7 aur 8 ka clear, simple aur structured study guide Roman"
+      }
+    ],
+    "quiz_result": "",
+    "cpp_report": null,
+    "voice_script": ""
+  },
+  {
+    "id": "811d0bb4ee",
+    "title": "SE101_Lecture 4",
+    "updated_at": "Dec 08, 09:59 PM",
+    "updated": 1796795940.5928853,
+    "topics_result": "Hello there! Let's explore **Problem Solving and Algorithms** together with a warm, clear overview. Think of this as your friendly roadmap for the fundamentals of how computers solve problems.\n\n---\n\n### **Key Topics & Study Priority**\n\n1. **The Role of Computer Programs & Problem Solving**\n   * **Priority:** **High**\n   * **Concept:** Computers are empty machines without software. Programming is essentially the art of solving problems through a computer. \n\n2. **The 3-Phase Problem Solving Process**\n   * **Priority:** **High**\n   * **Concept:** \n     * *Phase 1:* Analysis and Design (understanding requirements, creating algorithms, flowcharts, pseudocode).\n     * *Phase 2:* Implementation (coding and verifying).\n     * *Phase 3:* Maintenance (updating and modifying when requirements change, like grading scales).\n\n3. **Computational Thinking & Decomposition**\n   * **Priority:** **Medium**\n   * **Concept:** Breaking complex problems down into smaller, manageable subproblems (decomposition), recognizing patterns, using abstraction, and designing algorithms.\n\n4. **Definition & Properties of an Algorithm**\n   * **Priority:** **High**\n   * **Concept:** Named after the Persian scholar *Muhammad ibn Mūsā al-Khwārizmī*. An algorithm is an ordered, unambiguous, executable, and terminating set of steps.\n   * **Key Properties:** Correctness, Finiteness, Unambiguity, Defined Inputs/Outputs, Effectiveness, and Efficiency. *(Remember: An algorithm is independent of any specific programming language like C++!)*\n\n5. **Algorithm Representations & Building Blocks**\n   * **Priority:** **High**\n   * **Concept:** Represented via Natural Language, Pseudocode, Flowcharts, or Mathematics. \n   * **3 Core Building Blocks:** \n     1. *Sequence* (step-by-step)\n     2. *Selection* (making choices via `IF`)\n     3. *Iteration* (repeating via loops)\n\n---\n\nKeep these core phases and properties in mind as you study, and you'll master algorithm design in no time! Let me know if you'd like to dive deeper into any of these sections.",
+    "cpp_topics": [],
+    "chat_messages": [
+      {
+        "role": "user",
+        "content": "🎤 Voice command"
+      },
+      {
+        "role": "assistant",
+        "content": "Hello there! Let's explore **Problem Solving and Algorithms** together with a warm, clear overview. Think of this as your friendly roadmap for the fundamentals of how computers solve problems.\n\n---\n\n### **Key Topics & Study Priority**\n\n1. **The Role of Computer Programs & Problem Solving**\n   * **Priority:** **High**\n   * **Concept:** Computers are empty machines without software. Programming is essentially the art of solving problems through a computer. \n\n2. **The 3-Phase Problem Solving Process**\n   * **Priority:** **High**\n   * **Concept:** \n     * *Phase 1:* Analysis and Design (understanding requirements, creating algorithms, flowcharts, pseudocode).\n     * *Phase 2:* Implementation (coding and verifying).\n     * *Phase 3:* Maintenance (updating and modifying when requirements change, like grading scales).\n\n3. **Computational Thinking & Decomposition**\n   * **Priority:** **Medium**\n   * **Concept:** Breaking complex problems down into smaller, manageable subproblems (decomposition), recognizing patterns, using abstraction, and designing algorithms.\n\n4. **Definition & Properties of an Algorithm**\n   * **Priority:** **High**\n   * **Concept:** Named after the Persian scholar *Muhammad ibn Mūsā al-Khwārizmī*. An algorithm is an ordered, unambiguous, executable, and terminating set of steps.\n   * **Key Properties:** Correctness, Finiteness, Unambiguity, Defined Inputs/Outputs, Effectiveness, and Efficiency. *(Remember: An algorithm is independent of any specific programming language like C++!)*\n\n5. **Algorithm Representations & Building Blocks**\n   * **Priority:** **High**\n   * **Concept:** Represented via Natural Language, Pseudocode, Flowcharts, or Mathematics. \n   * **3 Core Building Blocks:** \n     1. *Sequence* (step-by-step)\n     2. *Selection* (making choices via `IF`)\n     3. *Iteration* (repeating via loops)\n\n---\n\nKeep these core phases and properties in mind as you study, and you'll master algorithm design in no time! Let me know if you'd like to dive deeper into any of these sections."
+      }
+    ],
+    "quiz_result": "",
+    "cpp_report": null,
+    "voice_script": ""
+  },
+  {
+    "id": "569902cff6",
+    "title": "itachi_logo",
+    "updated_at": "Dec 08, 09:46 PM",
+    "updated": 1796795217.9495778,
+    "topics_result": "Hello there! I'm happy to help you break down this image. \n\nThe image features **Itachi Uchiha**, one of the central figures from the anime and manga series *Naruto* by Masashi Kishimoto. Whether you are analyzing this for character design, literature/media studies, or anime lore, here is a structured study guide prioritized by importance:\n\n---\n\n### **Key Study Topics & Priorities**\n\n#### **1. High Priority (Core Themes & Lore)**\n* **Character Archetype & Tragedy:** \n  * *Context:* Itachi serves as a classic tragic hero/anti-villain. He bore the burden of eliminating his own clan (the Uchiha) to prevent civil war, operating as a double agent to protect the Hidden Leaf Village and his younger brother, Sasuke.\n* **The Sharingan & Ocular Jutsu (*Dōjutsu*):** \n  * *Example:* Note the glowing red eyes shown in the illustration. These represent his clan's bloodline limit (*Kekkei Genkai*), specifically tied to powerful illusions (*Tsukuyomi*) and unquenchable black flames (*Amaterasu*).\n\n#### **2. Medium Priority (Visual Symbolism & Affiliations)**\n* **Animal & Environmental Motifs (Crows and the Crimson Moon):** \n  * *Context:* The silhouettes of crows and the blood-red moon in",
+    "cpp_topics": [],
+    "chat_messages": [
+      {
+        "role": "user",
+        "content": "🎤 Voice command"
+      },
+      {
+        "role": "assistant",
+        "content": "Hello there! I'm happy to help you break down this image. \n\nThe image features **Itachi Uchiha**, one of the central figures from the anime and manga series *Naruto* by Masashi Kishimoto. Whether you are analyzing this for character design, literature/media studies, or anime lore, here is a structured study guide prioritized by importance:\n\n---\n\n### **Key Study Topics & Priorities**\n\n#### **1. High Priority (Core Themes & Lore)**\n* **Character Archetype & Tragedy:** \n  * *Context:* Itachi serves as a classic tragic hero/anti-villain. He bore the burden of eliminating his own clan (the Uchiha) to prevent civil war, operating as a double agent to protect the Hidden Leaf Village and his younger brother, Sasuke.\n* **The Sharingan & Ocular Jutsu (*Dōjutsu*):** \n  * *Example:* Note the glowing red eyes shown in the illustration. These represent his clan's bloodline limit (*Kekkei Genkai*), specifically tied to powerful illusions (*Tsukuyomi*) and unquenchable black flames (*Amaterasu*).\n\n#### **2. Medium Priority (Visual Symbolism & Affiliations)**\n* **Animal & Environmental Motifs (Crows and the Crimson Moon):** \n  * *Context:* The silhouettes of crows and the blood-red moon in"
+      }
+    ],
+    "quiz_result": "",
+    "cpp_report": null,
+    "voice_script": ""
+  }
+]
